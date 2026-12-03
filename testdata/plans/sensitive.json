@@ -1,0 +1,55 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.9.0",
+  "planned_values": {},
+  "resource_drift": [],
+  "resource_changes": [
+    {
+      "address": "aws_db_instance.app",
+      "mode": "managed",
+      "type": "aws_db_instance",
+      "name": "app",
+      "provider_name": "registry.terraform.io/hashicorp/aws",
+      "change": {
+        "actions": [
+          "update"
+        ],
+        "before": {
+          "name": "app",
+          "password": "EXAMPLE-SECRET-VALUE-0001",
+          "token": "EXAMPLE-TOKEN-VALUE-0002"
+        },
+        "after": {
+          "name": "app",
+          "password": "EXAMPLE-SECRET-VALUE-0003",
+          "token": "EXAMPLE-TOKEN-VALUE-0002"
+        },
+        "after_unknown": {},
+        "before_sensitive": {},
+        "after_sensitive": {
+          "password": true,
+          "token": true
+        }
+      }
+    }
+  ],
+  "configuration": {
+    "provider_config": {
+      "aws": {
+        "name": "aws",
+        "version_constraint": "~> 5.0"
+      }
+    },
+    "root_module": {
+      "module_calls": {
+        "vpc": {
+          "source": "terraform-aws-modules/vpc/aws",
+          "version_constraint": "5.1.0"
+        },
+        "local": {
+          "source": "./modules/app"
+        }
+      }
+    }
+  }
+}

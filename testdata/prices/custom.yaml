@@ -1,0 +1,4 @@
+# example prices
+prices:
+  aws_instance: 1000
+  aws_s3_bucket: 0
