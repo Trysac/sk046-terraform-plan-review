@@ -1,6 +1,6 @@
 ---
 name: terraform-plan-review
-description: "Review a terraform show -json plan: flag deletes and replacements, estimate rough monthly cost delta by resource type, surface drift, and give a go/no-go summary. File-only, no cloud access."
+description: "Review a terraform show -json plan: flag deletes and replacements, estimate rough monthly cost delta by resource type, surface drift, and give a go/no-go summary. File-only, no cloud access. Use when a Terraform plan is ready for review before apply."
 ---
 
 # Terraform plan review
