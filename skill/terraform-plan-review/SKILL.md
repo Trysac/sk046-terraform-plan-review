@@ -1,6 +1,8 @@
 ---
 name: terraform-plan-review
 description: "Review a terraform show -json plan: flag deletes and replacements, estimate rough monthly cost delta by resource type, surface drift, and give a go/no-go summary. File-only, no cloud access. Use when a Terraform plan is ready for review before apply."
+metadata:
+  version: "1.0.0"
 ---
 
 # Terraform plan review
@@ -12,6 +14,14 @@ never connect to a cloud account, never print attribute values (names only).
 
 - "Review this plan before applying", "what gets destroyed or replaced?", "how much would the monthly cost change?", "is there drift?"
 - A `plan.json` file or the output of `terraform show -json`.
+
+## When NOT to use
+
+- Accurate cost figures for a budget decision: use iac-cost-impact-review, or a pricing tool such as Infracost; these estimates are rough.
+- Secrets in Terraform code or state: use iac-secrets-review.
+- Architecture quality of the infrastructure (reliability, security pillars): use well-architected-iac-review.
+- Raw HCL without a plan: generate `terraform show -json` first; the skill reads plans.
+- Applying the plan: the review is file-only and never touches the cloud.
 
 ## Flow
 
