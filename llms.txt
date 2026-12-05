@@ -1,0 +1,17 @@
+# terraform-plan-review
+
+> Risk review of a `terraform show -json` plan. It flags deletes and replacements, newly opened network rules, drift, unpinned versions and an approximate monthly cost delta, then gives a verdict. It reads one file, never touches a cloud, and never prints attribute values, only names. Go module `github.com/Trysac/sk046-terraform-plan-review`, MIT licensed, Go >= 1.22, standard library only.
+
+## Docs
+
+- [README](README.md): problem, install, usage example
+- [AGENTS](AGENTS.md): commands, folder map, conventions, limits
+- [Architecture](docs/ARCHITECTURE.md): packages and their roles
+- [Usage](docs/usage.md): commands, flags and exit codes
+- [Rules](docs/rules.md): rule catalogue
+
+## Optional
+
+- [Testing](docs/TESTING.md): how the tests are organised
+- [Stack](docs/STACK.md): tools used and discarded
+- [Changelog](CHANGELOG.md): release history
